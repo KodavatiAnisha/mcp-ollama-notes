@@ -1,6 +1,6 @@
-LOCAL LLM NOTE SYSTEM
+LLM NOTE SYSTEM
 
-Local LLM Note System is a simple AI-powered note management application built using FastAPI and a locally running Large Language Model (LLM) through Ollama.
+LLM Note System is a simple AI-powered note management application built using FastAPI and a locally running Large Language Model (LLM) through Ollama.
 
 This project demonstrates how to integrate a local LLM with a backend API to create, store, and manage notes without relying on any cloud services.
 
